@@ -10,9 +10,9 @@
   "devDependencies": {
     "@dotenvx/dotenvx": "^2.38.2",
     "eslint": "^8.57.1",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.1.9",
     "jsonwebtoken": "^9.0.3",
-    "prettier": "^3.9.10",
+    "prettier": "^3.10.1",
     "web-ext": "^10.8.0"
   },
   "webExt": {
